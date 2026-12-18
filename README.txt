@@ -1,21 +1,20 @@
-KEEPING FAMILIES MOVING FOUNDATION WEBSITE
+KEEPING FAMILIES MOVING FOUNDATION — WEBSITE UPDATE
 
 Files:
-- index.html: the complete one-page website.
+- index.html: replacement website page
 
-Suggested free hosting:
-- GitHub Pages (free for public repositories).
+Publish update:
+1. Open your GitHub repository (keepingfamiliesmoving).
+2. Choose Add file > Upload files.
+3. Upload this index.html and choose to replace the existing file.
+4. Commit changes to the main branch.
+5. Wait a few minutes, then visit https://keepingfamiliesmoving.org.
 
-Suggested domain:
-- keepingfamiliesmoving.org (purchase separately; not included).
+ASSISTANCE FORM EMAIL SETUP:
+The form is configured to send submissions to Mechanicdog1387@gmail.com using FormSubmit.
+On the first test submission, FormSubmit should email that address an activation link.
+Open the email and click Activate before expecting future form submissions.
+Check spam/junk if it does not arrive. Do not ask applicants for SSNs, bank details,
+passwords, or sensitive medical records through this basic form.
 
-Basic publishing outline:
-1. Create/sign in to a GitHub account.
-2. Create a new public repository named keepingfamiliesmoving.org.
-3. Upload index.html to the repository's root.
-4. In Settings > Pages, choose Deploy from a branch, select main and /(root), then Save.
-5. After GitHub Pages provides the site address, add the custom domain in Settings > Pages.
-6. At your domain registrar, enter the DNS records GitHub Pages currently specifies for your account.
-7. Wait for DNS to propagate, then enable Enforce HTTPS in the Pages settings when available.
-
-The domain is not registered and the site is not published by this ZIP.
+The form is not yet verified as working until the activation email is confirmed and a test submission is received.
